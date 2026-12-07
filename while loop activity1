@@ -1,0 +1,32 @@
+total_chore=4
+original_count=total_chore
+print(f"you have {original_count} chore to do today\n") 
+complete_count=0
+chore_num=1
+while chore_num <= total_chore:
+    if chore_num==1:nextchore="make your bed"
+    elif chore_num==2:nextchore="feed your pet"
+    elif chore_num==3:nextchore="take out the trash"
+    else:nextchore="wash the dishes"
+    answer=input(f"have you finished {nextchore}? (yes/no):")
+    if answer=="yes":
+        complete_count+=1
+        chore_num+=1
+        print("good job")
+    else:
+        print("you need to finish your chores")
+        print(",chores remaining:",total_chores-complete_count)
+        print()
+print("great work completing check list today")
+print("now lets safely eek at an infinite loop")
+test_value = 0
+safety_counter = 0
+while test_value <= 0:
+    print("This condition never changes, so this would run forever!")
+    safety_counter += 1
+    if safety_counter == 3:
+        print("(Stopping here on purpose - a real infinite loop never stops on its own!)")
+        print("Chores Assigned Today:", original_count)
+        print("Chores Completed:", completed_count)
+        print("Chores Remaining:", total_chores - completed_count)
+
